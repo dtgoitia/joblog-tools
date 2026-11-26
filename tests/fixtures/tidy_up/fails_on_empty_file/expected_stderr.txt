@@ -1,0 +1,1 @@
+error: provided file is empty: {{path}}

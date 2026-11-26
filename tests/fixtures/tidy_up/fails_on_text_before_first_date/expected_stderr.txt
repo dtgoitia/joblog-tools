@@ -1,0 +1,1 @@
+error: day logs must start with a date (line 1: "some notes")
